@@ -5,7 +5,7 @@ const MainPage = require('../pageobjects/main.page.js')
 
 describe('My Login application', () => {
     it('should login with valid credentials', async () => {
-        browser.maximizeWindow();
+        await browser.maximizeWindow();
         await MainPage.open();
         await MainPage.login('VariousVeres', 'azAZ09@-')        
         const btn = await MainPage.logoutButton;
